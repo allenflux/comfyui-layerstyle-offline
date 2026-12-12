@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-layerstyle-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI_LayerStyle with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "2.0.43"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-layerstyle-offline"
+Upstream = "https://github.com/chflame163/ComfyUI_LayerStyle"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI_LayerStyle (Offline)"
+Icon = ""
