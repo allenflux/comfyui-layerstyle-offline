@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerColor: Exposure`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Exposure"]
-    A["image · IMAGE<br/>exposure · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Exposure · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `LayerColor: Gamma`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Gamma"]
-    A["image · IMAGE<br/>gamma · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Gamma · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `LayerColor: HSV`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  HSV"]
-    A["image · IMAGE<br/>H · INT<br/>S · INT<br/>V · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: HSV · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `LayerColor: LAB`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  LAB"]
-    A["image · IMAGE<br/>L · INT<br/>A · INT<br/>B · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: LAB · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +81,7 @@ flowchart LR
 
 工作流标识 `LayerColor: Levels`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Levels"]
-    A["image · IMAGE<br/>channel · COMBO<br/>black_point · INT<br/>white_point · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Levels · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +100,7 @@ flowchart LR
 
 工作流标识 `LayerColor: LUT Apply`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  LUT Apply"]
-    A["image · IMAGE<br/>LUT · COMBO<br/>color_space · COMBO<br/>strength · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: LUT Apply · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,15 +116,7 @@ flowchart LR
 
 工作流标识 `LayerColor: Negative`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Negative"]
-    A["image · IMAGE<br/>negative_channel · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Negative · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +130,7 @@ flowchart LR
 
 工作流标识 `LayerColor: RGB`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  RGB"]
-    A["image · IMAGE<br/>R · INT<br/>G · INT<br/>B · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: RGB · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -210,15 +146,7 @@ flowchart LR
 
 工作流标识 `LayerColor: YUV`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  YUV"]
-    A["image · IMAGE<br/>Y · INT<br/>U · INT<br/>V · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: YUV · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +162,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ColorName`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Color Name"]
-    A["color · STRING<br/>palette · COMBO"] -->|必填| N
-    N -->|输出| Z["color_name · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Color Name · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

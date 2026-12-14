@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerMask: SegformerClothesPipelineLoader`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Clothes Pipeline"]
-    A["model · COMBO<br/>face · BOOLEAN<br/>hair · BOOLEAN<br/>hat · BOOLEAN<br/>另有 14 项"] -->|必填| N
-    N -->|输出| Z["segformer_pipeline · SegPipeline"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Clothes Pipeline · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -59,15 +51,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerClothesSetting`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Clothes Setting"]
-    A["face · BOOLEAN<br/>hair · BOOLEAN<br/>hat · BOOLEAN<br/>sunglass · BOOLEAN<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["segformer_clothes_setting · LS_SEGFORMER_SETTING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Clothes Setting · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +80,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerFashionPipelineLoader`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Fashion Pipeline"]
-    A["model · COMBO<br/>shirt · BOOLEAN<br/>top · BOOLEAN<br/>sweater · BOOLEAN<br/>另有 43 项"] -->|必填| N
-    N -->|输出| Z["segformer_pipeline · SegPipeline"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Fashion Pipeline · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,15 +139,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerFashionSetting`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Fashion Setting"]
-    A["shirt · BOOLEAN<br/>top · BOOLEAN<br/>sweater · BOOLEAN<br/>cardigan · BOOLEAN<br/>另有 42 项"] -->|必填| N
-    N -->|输出| Z["segformer_fashion_setting · LS_SEGFORMER_SETTING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Fashion Setting · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +197,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerUltraV2`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Ultra V2"]
-    A["image · IMAGE<br/>segformer_pipeline · SegPipeline<br/>detail_method · COMBO<br/>detail_erode · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Ultra V2 · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,15 +220,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerUltraV3`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer Ultra V3"]
-    A["image · IMAGE<br/>segformer_model · LS_SEGFORMER_MODEL<br/>segformer_setting · LS_SEGFORMER_SETTING<br/>detail_method · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer Ultra V3 · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -291,17 +243,7 @@ flowchart LR
 
 工作流标识 `LayerMask: Shadow & Highlight Mask`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Shadow   Highlight Mask"]
-    A["image · IMAGE<br/>shadow_level_offset · INT<br/>shadow_range · FLOAT<br/>highlight_level_offset · INT<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["shadow_mask · MASK<br/>highlight_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Shadow & Highlight Mask · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -320,17 +262,7 @@ flowchart LR
 
 工作流标识 `LayerMask: ShadowHighlightMaskV2`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Shadow Highlight Mask V2"]
-    A["image · IMAGE<br/>shadow_level_offset · INT<br/>shadow_range · FLOAT<br/>highlight_level_offset · INT<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["shadow_mask · MASK<br/>highlight_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Shadow Highlight Mask V2 · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -349,17 +281,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: ColorOverlay`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  ColorOverlay"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 2 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: ColorOverlay · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -378,17 +300,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: ColorOverlay V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  ColorOverlay V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 2 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: ColorOverlay V2 · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

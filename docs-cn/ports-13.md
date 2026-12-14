@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-12.md)　·　[下一页](ports-14.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerUtility: ImageScaleByAspectRatio`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageScaleByAspectRatio"]
-    A["aspect_ratio · COMBO<br/>proportional_width · INT<br/>proportional_height · INT<br/>fit · COMBO<br/>另有 4 项"] -->|必填| N
-    B["image · IMAGE<br/>mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>original_size · BOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageScaleByAspectRatio · 接线图](art/node-121.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,17 +47,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageScaleByAspectRatio V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageScaleByAspectRatio V2"]
-    A["aspect_ratio · COMBO<br/>proportional_width · INT<br/>proportional_height · INT<br/>fit · COMBO<br/>另有 5 项"] -->|必填| N
-    B["image · IMAGE<br/>mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>original_size · BOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageScaleByAspectRatio V2 · 接线图](art/node-122.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -94,17 +74,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageScaleRestore`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageScaleRestore"]
-    A["image · IMAGE<br/>scale · FLOAT<br/>method · COMBO<br/>scale_by_longest_side · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK<br/>original_size · BOX"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>original_size · BOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageScaleRestore · 接线图](art/node-123.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,17 +97,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageScaleRestore V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageScaleRestore V2"]
-    A["image · IMAGE<br/>scale · FLOAT<br/>method · COMBO<br/>scale_by · COMBO<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK<br/>original_size · BOX"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>original_size · BOX<br/>width · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageScaleRestore V2 · 接线图](art/node-124.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,17 +120,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageShift`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageShift"]
-    A["image · IMAGE<br/>shift_x · INT<br/>shift_y · INT<br/>cyclic · BOOLEAN<br/>另有 3 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>border_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageShift · 接线图](art/node-125.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +142,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: LayerImageTransform`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  LayerImageTransform"]
-    A["image · IMAGE<br/>x · INT<br/>y · INT<br/>mirror · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: LayerImageTransform · 接线图](art/node-126.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +163,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: LayerMaskTransform`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  LayerMaskTransform"]
-    A["mask · MASK<br/>x · INT<br/>y · INT<br/>mirror · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: LayerMaskTransform · 接线图](art/node-127.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,15 +184,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: LoadVQAModel`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Load VQA Model"]
-    A["model · COMBO<br/>precision · COMBO<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["vqa_model · VQA_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Load VQA Model · 接线图](art/node-128.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -273,15 +199,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: NanoBananaImageScale`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Nano Banana Image Scale"]
-    A["image · IMAGE<br/>method · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Nano Banana Image Scale · 接线图](art/node-129.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -295,15 +213,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: Pad Image Batch to 8n+1`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Pad Image Batch to 8n+1"]
-    A["images · IMAGE<br/>multiplier · INT<br/>remainder · INT"] -->|必填| N
-    N -->|输出| Z["images · IMAGE<br/>original_batch_length · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Pad Image Batch to 8n+1 · 接线图](art/node-130.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

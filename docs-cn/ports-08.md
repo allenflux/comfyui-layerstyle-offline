@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerStyle: DropShadow`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  DropShadow"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: DropShadow · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,17 +44,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: DropShadow V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  DropShadow V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: DropShadow V2 · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,17 +67,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: DropShadow V3`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  DropShadow V3"]
-    A["layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>opacity · INT<br/>另有 5 项"] -->|必填| N
-    B["background_image · IMAGE<br/>layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: DropShadow V3 · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -120,17 +90,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: Gradient Map`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  Gradient Map"]
-    A["image · IMAGE<br/>start_color · STRING<br/>mid_color · STRING<br/>end_color · STRING<br/>另有 2 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>gradient · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: Gradient Map · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,17 +110,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: GradientOverlay`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  GradientOverlay"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: GradientOverlay · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,17 +133,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: GradientOverlay V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  GradientOverlay V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: GradientOverlay V2 · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,17 +156,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: InnerGlow`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  InnerGlow"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: InnerGlow · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -249,17 +179,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: InnerGlow V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  InnerGlow V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: InnerGlow V2 · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,17 +202,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: InnerShadow`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  InnerShadow"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: InnerShadow · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -315,17 +225,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: InnerShadow V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  InnerShadow V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: InnerShadow V2 · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

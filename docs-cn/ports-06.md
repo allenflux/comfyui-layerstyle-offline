@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerMask: MaskGradient`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskGradient"]
-    A["mask · MASK<br/>invert_mask · BOOLEAN<br/>gradient_side · COMBO<br/>gradient_scale · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskGradient · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `LayerMask: MaskGrow`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskGrow"]
-    A["mask · MASK<br/>invert_mask · BOOLEAN<br/>grow · INT<br/>blur · INT"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskGrow · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `LayerMask: MaskInvert`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskInvert"]
-    A["mask · MASK"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskInvert · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -92,15 +68,7 @@ flowchart LR
 
 工作流标识 `LayerMask: MaskMotionBlur`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskMotionBlur"]
-    A["mask · MASK<br/>invert_mask · BOOLEAN<br/>blur · INT<br/>angle · FLOAT"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskMotionBlur · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +84,7 @@ flowchart LR
 
 工作流标识 `LayerMask: MaskPreview`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskPreview"]
-    A["mask · MASK"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskPreview · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -139,15 +99,7 @@ flowchart LR
 
 工作流标识 `LayerMask: MaskStroke`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  MaskStroke"]
-    A["mask · MASK<br/>invert_mask · BOOLEAN<br/>stroke_grow · INT<br/>stroke_width · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: MaskStroke · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,17 +116,7 @@ flowchart LR
 
 工作流标识 `LayerMask: PixelSpread`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  PixelSpread"]
-    A["image · IMAGE<br/>invert_mask · BOOLEAN<br/>mask_grow · INT"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: PixelSpread · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,15 +132,7 @@ flowchart LR
 
 工作流标识 `LayerMask: RemBgUltra`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  RemBgUltra"]
-    A["image · IMAGE<br/>detail_range · INT<br/>black_point · FLOAT<br/>white_point · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: RemBgUltra · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,15 +150,7 @@ flowchart LR
 
 工作流标识 `LayerMask: RmBgUltra V2`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  RmBgUltra V2"]
-    A["image · IMAGE<br/>detail_method · COMBO<br/>detail_erode · INT<br/>detail_dilate · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: RmBgUltra V2 · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -246,15 +172,7 @@ flowchart LR
 
 工作流标识 `LayerMask: SegformerB2ClothesUltra`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  Segformer B2 Clothes Ultra"]
-    A["image · IMAGE<br/>face · BOOLEAN<br/>hair · BOOLEAN<br/>hat · BOOLEAN<br/>另有 21 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: Segformer B2 Clothes Ultra · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

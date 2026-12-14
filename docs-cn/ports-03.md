@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerUtility: NameToColor`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Name To Color"]
-    A["color_name · STRING<br/>palette · COMBO<br/>in_palette_only · BOOLEAN<br/>default_color · STRING<br/>另有 3 项"] -->|必填| N
-    B["size_as · *"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>color · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Name To Color · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,15 +42,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: AddGrain`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Add Grain"]
-    A["image · IMAGE<br/>grain_power · FLOAT<br/>grain_scale · FLOAT<br/>grain_sat · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Add Grain · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,15 +58,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: ChannelShake`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  ChannelShake"]
-    A["image · IMAGE<br/>distance · INT<br/>angle · FLOAT<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: ChannelShake · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -100,15 +74,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: ColorMap`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  ColorMap"]
-    A["image · IMAGE<br/>color_map · COMBO<br/>opacity · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: ColorMap · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,17 +89,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: DistortDisplace`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Distort Displace"]
-    A["image · IMAGE<br/>material_image · IMAGE<br/>distort_strength · FLOAT<br/>smoothness · INT<br/>另有 5 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>displaced_material · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Distort Displace · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,17 +112,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: Film`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Film"]
-    A["image · IMAGE<br/>center_x · FLOAT<br/>center_y · FLOAT<br/>saturation · FLOAT<br/>另有 9 项"] -->|必填| N
-    B["depth_map · IMAGE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Film · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,17 +138,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: FilmV2`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Film V2"]
-    A["image · IMAGE<br/>center_x · FLOAT<br/>center_y · FLOAT<br/>saturation · FLOAT<br/>另有 10 项"] -->|必填| N
-    B["depth_map · IMAGE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Film V2 · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +165,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: GaussianBlurV2`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Gaussian Blur V2"]
-    A["image · IMAGE<br/>blur · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Gaussian Blur V2 · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +179,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: GaussianBlur`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  GaussianBlur"]
-    A["image · IMAGE<br/>blur · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: GaussianBlur · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -273,17 +193,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: HalfTone`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  HalfTone"]
-    A["image · IMAGE<br/>dot_size · INT<br/>angle · FLOAT<br/>shape · COMBO<br/>另有 3 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: HalfTone · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

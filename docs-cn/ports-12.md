@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-11.md)　·　[下一页](ports-13.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerUtility: ImageBlend V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageBlend V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 1 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageBlend V2 · 接线图](art/node-111.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +39,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageBlendAdvance`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageBlendAdvance"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 9 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageBlendAdvance · 接线图](art/node-112.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,17 +66,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageBlendAdvance V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageBlendAdvance V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 9 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageBlendAdvance V2 · 接线图](art/node-113.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,17 +93,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageBlendAdvance V3`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageBlendAdvance V3"]
-    A["layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>opacity · INT<br/>另有 8 项"] -->|必填| N
-    B["background_image · IMAGE<br/>layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageBlendAdvance V3 · 接线图](art/node-114.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,17 +120,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageChannelMerge`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageChannelMerge"]
-    A["channel_1 · IMAGE<br/>channel_2 · IMAGE<br/>channel_3 · IMAGE<br/>mode · COMBO"] -->|必填| N
-    B["channel_4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageChannelMerge · 接线图](art/node-115.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -187,15 +137,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageChannelSplit`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageChannelSplit"]
-    A["image · IMAGE<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["channel_1 · IMAGE<br/>channel_2 · IMAGE<br/>channel_3 · IMAGE<br/>channel_4 · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageChannelSplit · 接线图](art/node-116.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +154,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageCombineAlpha`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageCombineAlpha"]
-    A["RGB_image · IMAGE<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["RGBA_image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageCombineAlpha · 接线图](art/node-117.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,17 +168,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageHub`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageHub"]
-    A["output · INT<br/>random_output · BOOLEAN"] -->|必填| N
-    B["input1_image · IMAGE<br/>input1_mask · MASK<br/>input2_image · IMAGE<br/>input2_mask · MASK<br/>另有 14 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageHub · 接线图](art/node-118.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -277,17 +201,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageOpacity`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageOpacity"]
-    A["image · IMAGE<br/>opacity · INT<br/>invert_mask · BOOLEAN"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageOpacity · 接线图](art/node-119.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -304,17 +218,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageRemoveAlpha`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ImageRemoveAlpha"]
-    A["RGBA_image · IMAGE<br/>fill_background · BOOLEAN<br/>background_color · STRING"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["RGB_image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ImageRemoveAlpha · 接线图](art/node-120.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

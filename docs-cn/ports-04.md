@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerFilter: HDREffects`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  HDR Effects"]
-    A["image · IMAGE<br/>hdr_intensity · FLOAT<br/>shadow_intensity · FLOAT<br/>highlight_intensity · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: HDR Effects · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: LightLeak`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  LightLeak"]
-    A["image · IMAGE<br/>light · COMBO<br/>corner · COMBO<br/>hue · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: LightLeak · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +58,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: MotionBlur`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  MotionBlur"]
-    A["image · IMAGE<br/>angle · INT<br/>blur · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: MotionBlur · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,15 +73,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: Sharp & Soft`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  Sharp   Soft"]
-    A["images · IMAGE<br/>enhance · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: Sharp & Soft · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +87,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: SkinBeauty`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  SkinBeauty"]
-    A["image · IMAGE<br/>smooth · INT<br/>threshold · INT<br/>opacity · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>beauty_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: SkinBeauty · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,15 +104,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: SoftLight`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  SoftLight"]
-    A["image · IMAGE<br/>soft · FLOAT<br/>threshold · INT<br/>opacity · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: SoftLight · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +120,7 @@ flowchart LR
 
 工作流标识 `LayerFilter: WaterColor`　·　菜单 `😺dzNodes/LayerFilter`
 
-```mermaid
-flowchart LR
-    N["LayerFilter  WaterColor"]
-    A["image · IMAGE<br/>line_density · INT<br/>opacity · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerFilter: WaterColor · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,17 +135,7 @@ flowchart LR
 
 工作流标识 `LayerMask: BlendIf Mask`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  BlendIf Mask"]
-    A["image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_if · COMBO<br/>black_point · INT<br/>另有 3 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: BlendIf Mask · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,17 +155,7 @@ flowchart LR
 
 工作流标识 `LayerMask: CreateGradientMask`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  CreateGradientMask"]
-    A["width · INT<br/>height · INT<br/>gradient_side · COMBO<br/>gradient_scale · INT<br/>另有 2 项"] -->|必填| N
-    B["size_as · *"] -->|可选| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: CreateGradientMask · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,17 +174,7 @@ flowchart LR
 
 工作流标识 `LayerMask: DrawRoundedRectangle`　·　菜单 `😺dzNodes/LayerMask`
 
-```mermaid
-flowchart LR
-    N["LayerMask  DrawRoundedRectangle"]
-    A["rounded_rect_radius · INT<br/>anti_aliasing · INT<br/>width · INT<br/>height · INT"] -->|必填| N
-    B["size_as · *"] -->|可选| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerMask: DrawRoundedRectangle · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

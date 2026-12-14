@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-15.md)　·　[下一页](ports-17.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerUtility: NumberCalculatorV2`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Number Calculator V2"]
-    A["a_value · STRING<br/>b_value · STRING<br/>operator · COMBO"] -->|必填| N
-    B["a · *<br/>b · *"] -->|可选| N
-    N -->|输出| Z["int · INT<br/>float · FLOAT<br/>string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Number Calculator V2 · 接线图](art/node-151.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,15 +40,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: PrintInfo`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  PrintInfo"]
-    A["anything · *"] -->|必填| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: PrintInfo · 接线图](art/node-152.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,17 +55,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: RandomGenerator`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Random Generator"]
-    A["min_value · FLOAT<br/>max_value · FLOAT<br/>float_decimal_places · INT<br/>fix_seed · BOOLEAN"] -->|必填| N
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["int · INT<br/>float · FLOAT<br/>bool · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Random Generator · 接线图](art/node-153.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,17 +74,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: RandomGeneratorV2`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Random Generator V2"]
-    A["min_value · FLOAT<br/>max_value · FLOAT<br/>least · FLOAT<br/>float_decimal_places · INT<br/>另有 1 项"] -->|必填| N
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["int · INT<br/>float · FLOAT<br/>bool · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Random Generator V2 · 接线图](art/node-154.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +94,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: RGB Value`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  RGB Value"]
-    A["color_value · *"] -->|必填| N
-    N -->|输出| Z["R · INT<br/>G · INT<br/>B · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: RGB Value · 接线图](art/node-155.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +109,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: Seed`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Seed"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["seed · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Seed · 接线图](art/node-156.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,15 +122,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: String`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  String"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: String · 接线图](art/node-157.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,15 +135,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: StringCondition`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  String Condition"]
-    A["text · STRING<br/>condition · COMBO<br/>sub_string · STRING"] -->|必填| N
-    N -->|输出| Z["output · BOOLEAN<br/>string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: String Condition · 接线图](art/node-158.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,17 +151,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: SwitchCase`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Switch Case"]
-    A["switch_condition · STRING<br/>case_1 · STRING<br/>case_2 · STRING<br/>case_3 · STRING<br/>另有 1 项"] -->|必填| N
-    B["input_1 · *<br/>input_2 · *<br/>input_3 · *"] -->|可选| N
-    N -->|输出| Z["端口 · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Switch Case · 接线图](art/node-159.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,17 +171,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: TextPreseter`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Text Preseter"]
-    A["title · STRING<br/>content · STRING"] -->|必填| N
-    B["text_preset · LS_TEXT_PRESET"] -->|可选| N
-    N -->|输出| Z["text_preset · LS_TEXT_PRESET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Text Preseter · 接线图](art/node-160.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,25 +1,20 @@
-# ComfyUI LayerStyle
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="LayerStyle · 调整前景和背景色调并按遮罩合成"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/058-layer-negative.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 用图层和遮罩组织图像合成，并对亮度、对比度、色温和高光阴影分别调色。适合先调整前景与背景的色调，再完成叠加。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/058-layer-negative.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["准备前景和背景"] --> B["匹配色温与亮度"] --> C["用遮罩控制图层范围"] --> D["合成并检查边缘"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![准备前景和背景 → 匹配色温与亮度 → 用遮罩控制图层范围 → 合成并检查边缘](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **2.0.47**　·　**171** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install comfyui-layerstyle-offline@2.0.47 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install comfyui-layerstyle-offline@2.0.47 --mode local --no-deps --ex
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -206,6 +201,10 @@ comfy node install comfyui-layerstyle-offline@2.0.47 --mode local --no-deps --ex
 | [LayerUtility: Purge VRAM](docs-cn/ports-17.md#node-169) | `LayerUtility: PurgeVRAM` | 3 / 0 | 执行终点 |
 | [LayerUtility: Purge VRAM V2](docs-cn/ports-17.md#node-170) | `LayerUtility: PurgeVRAM V2` | 3 / 0 | `*` |
 | [LayerUtility: Queue Stop](docs-cn/ports-18.md#node-171) | `LayerUtility: QueueStop` | 3 / 0 | `*` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-16.md)　·　[下一页](ports-18.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerUtility: TextBox`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  TextBox"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: TextBox · 接线图](art/node-161.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,17 +34,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: TextJoin`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  TextJoin"]
-    A["text_1 · STRING"] -->|必填| N
-    B["text_2 · STRING<br/>text_3 · STRING<br/>text_4 · STRING"] -->|可选| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: TextJoin · 接线图](art/node-162.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,17 +50,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: TextJoinV2`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  TextJoinV2"]
-    A["text_1 · STRING<br/>delimiter · STRING"] -->|必填| N
-    B["text_2 · STRING<br/>text_3 · STRING<br/>text_4 · STRING"] -->|可选| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: TextJoinV2 · 接线图](art/node-163.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,15 +67,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: XY to Percent`　·　菜单 `😺dzNodes/LayerUtility/Data`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  XY to Percent"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>x · INT<br/>y · INT"] -->|必填| N
-    N -->|输出| Z["x_percent · FLOAT<br/>y_percent · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: XY to Percent · 接线图](art/node-164.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -120,17 +84,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: BatchSelector`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Batch Selector"]
-    A["select · STRING"] -->|必填| N
-    B["images · IMAGE<br/>masks · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Batch Selector · 接线图](art/node-165.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -146,15 +100,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageTaggerSave`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Image Tagger Save"]
-    A["image · IMAGE<br/>tag_text · STRING<br/>custom_path · STRING<br/>filename_prefix · STRING<br/>另有 4 项"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Image Tagger Save · 接线图](art/node-166.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +121,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ImageTaggerSaveV2`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Image Tagger Save V2"]
-    A["image · IMAGE<br/>tag_text · STRING<br/>custom_path · STRING<br/>custom_filename · STRING<br/>另有 6 项"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Image Tagger Save V2 · 接线图](art/node-167.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,17 +144,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: LoadImagesFromPath`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Load Images From Path"]
-    A["path · STRING"] -->|必填| N
-    B["image_load_cap · INT<br/>select_every_nth · INT"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK<br/>file_name · STRING<br/>frame_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Load Images From Path · 接线图](art/node-168.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +162,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: PurgeVRAM`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Purge VRAM"]
-    A["anything · *<br/>purge_cache · BOOLEAN<br/>purge_models · BOOLEAN"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Purge VRAM · 接线图](art/node-169.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -258,15 +178,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: PurgeVRAM V2`　·　菜单 `😺dzNodes/LayerUtility/SystemIO`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Purge VRAM V2"]
-    A["anything · *<br/>purge_cache · BOOLEAN<br/>purge_models · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["any · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Purge VRAM V2 · 接线图](art/node-170.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

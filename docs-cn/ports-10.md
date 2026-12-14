@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerUtility: CropByMask`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  CropByMask"]
-    A["image · IMAGE<br/>mask_for_crop · MASK<br/>invert_mask · BOOLEAN<br/>detect · COMBO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["croped_image · IMAGE<br/>croped_mask · MASK<br/>crop_box · BOX<br/>box_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: CropByMask · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,17 +44,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: CropByMask V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  CropByMask V2"]
-    A["image · IMAGE<br/>mask · MASK<br/>invert_mask · BOOLEAN<br/>detect · COMBO<br/>另有 5 项"] -->|必填| N
-    B["crop_box · BOX"] -->|可选| N
-    N -->|输出| Z["croped_image · IMAGE<br/>croped_mask · MASK<br/>crop_box · BOX<br/>box_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: CropByMask V2 · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,17 +69,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: CropByMask V3`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  CropByMask V3"]
-    A["image · IMAGE<br/>mask · MASK<br/>invert_mask · BOOLEAN<br/>detect · COMBO<br/>另有 5 项"] -->|必填| N
-    B["crop_box · BOX"] -->|可选| N
-    N -->|输出| Z["croped_image · IMAGE<br/>croped_mask · MASK<br/>crop_box · BOX<br/>box_preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: CropByMask V3 · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,17 +94,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ExtendCanvas`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ExtendCanvas"]
-    A["image · IMAGE<br/>invert_mask · BOOLEAN<br/>top · INT<br/>bottom · INT<br/>另有 3 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ExtendCanvas · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,17 +115,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ExtendCanvasV2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ExtendCanvas V2"]
-    A["image · IMAGE<br/>invert_mask · BOOLEAN<br/>top · INT<br/>bottom · INT<br/>另有 3 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ExtendCanvas V2 · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,15 +136,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: FluxKontextImageScale`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Flux Kontext Image Scale"]
-    A["image · IMAGE<br/>method · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Flux Kontext Image Scale · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +150,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: GetMainColors`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Get Main Colors"]
-    A["image · IMAGE<br/>k_means_algorithm · COMBO"] -->|必填| N
-    N -->|输出| Z["preview_image · IMAGE<br/>color_1 · STRING<br/>color_2 · STRING<br/>color_3 · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Get Main Colors · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,15 +169,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: GetMainColorsV2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Get Main Colors V2"]
-    A["image · IMAGE<br/>k_means_algorithm · COMBO"] -->|必填| N
-    N -->|输出| Z["preview_image · IMAGE<br/>color_1 · STRING<br/>color_2 · STRING<br/>color_3 · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Get Main Colors V2 · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,15 +188,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: GetImageSize`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  GetImageSize"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>original_size · BOX"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: GetImageSize · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -283,15 +203,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: GradientImage`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  GradientImage"]
-    A["width · INT<br/>height · INT<br/>angle · INT<br/>start_color · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: GradientImage · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

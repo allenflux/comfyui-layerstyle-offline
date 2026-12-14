@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `LayerStyle: OuterGlow`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  OuterGlow"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: OuterGlow · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,17 +44,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: OuterGlow V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  OuterGlow V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: OuterGlow V2 · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,17 +67,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: Stroke`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  Stroke"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 5 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: Stroke · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,17 +89,7 @@ flowchart LR
 
 工作流标识 `LayerStyle: Stroke V2`　·　菜单 `😺dzNodes/LayerStyle`
 
-```mermaid
-flowchart LR
-    N["LayerStyle  Stroke V2"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>invert_mask · BOOLEAN<br/>blend_mode · COMBO<br/>另有 5 项"] -->|必填| N
-    B["layer_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerStyle: Stroke V2 · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +111,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: CheckMask`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Check Mask"]
-    A["mask · MASK<br/>white_point · INT<br/>area_percent · INT"] -->|必填| N
-    N -->|输出| Z["bool · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Check Mask · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +126,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: CheckMaskV2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  Check Mask V2"]
-    A["mask · MASK<br/>method · COMBO<br/>white_point · INT<br/>area_percent · FLOAT"] -->|必填| N
-    N -->|输出| Z["bool · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: Check Mask V2 · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -198,15 +142,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ColorImage`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ColorImage"]
-    A["width · INT<br/>height · INT<br/>color · STRING"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ColorImage · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,17 +157,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ColorImage V2`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ColorImage V2"]
-    A["size · COMBO<br/>custom_width · INT<br/>custom_height · INT<br/>color · STRING"] -->|必填| N
-    B["size_as · *"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ColorImage V2 · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -248,15 +174,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: ColorPicker`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  ColorPicker"]
-    A["color · COLOR<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["value · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: ColorPicker · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,15 +188,7 @@ flowchart LR
 
 工作流标识 `LayerUtility: CropBoxResolve`　·　菜单 `😺dzNodes/LayerUtility`
 
-```mermaid
-flowchart LR
-    N["LayerUtility  CropBoxResolve"]
-    A["crop_box · BOX"] -->|必填| N
-    N -->|输出| Z["x · INT<br/>y · INT<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerUtility: CropBoxResolve · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

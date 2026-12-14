@@ -1,4 +1,4 @@
-# ComfyUI\_LayerStyle · 接线图册
+# LayerStyle · 接线图册
 
 [返回节点索引](../README.MD#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LayerColor: AutoAdjust`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  AutoAdjust"]
-    A["image · IMAGE<br/>strength · INT<br/>brightness · INT<br/>contrast · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: AutoAdjust · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +41,7 @@ flowchart LR
 
 工作流标识 `LayerColor: AutoAdjustV2`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  AutoAdjust V2"]
-    A["image · IMAGE<br/>strength · INT<br/>brightness · INT<br/>contrast · INT<br/>另有 5 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: AutoAdjust V2 · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,17 +63,7 @@ flowchart LR
 
 工作流标识 `LayerColor: AutoBrightness`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  AutoBrightness"]
-    A["image · IMAGE<br/>strength · INT<br/>saturation · INT"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: AutoBrightness · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +79,7 @@ flowchart LR
 
 工作流标识 `LayerColor: Brightness & Contrast`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Brightness   Contrast"]
-    A["image · IMAGE<br/>brightness · FLOAT<br/>contrast · FLOAT<br/>saturation · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Brightness & Contrast · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -131,15 +95,7 @@ flowchart LR
 
 工作流标识 `LayerColor: BrightnessContrastV2`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Brightness Contrast V2"]
-    A["image · IMAGE<br/>brightness · FLOAT<br/>contrast · FLOAT<br/>saturation · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Brightness Contrast V2 · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,17 +111,7 @@ flowchart LR
 
 工作流标识 `LayerColor: Color of Shadow & Highlight`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Color of Shadow   Highlight"]
-    A["image · IMAGE<br/>shadow_brightness · FLOAT<br/>shadow_saturation · FLOAT<br/>shadow_hue · INT<br/>另有 7 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Color of Shadow & Highlight · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +135,7 @@ flowchart LR
 
 工作流标识 `LayerColor: ColorAdapter`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  ColorAdapter"]
-    A["image · IMAGE<br/>color_ref_image · IMAGE<br/>opacity · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: ColorAdapter · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,15 +150,7 @@ flowchart LR
 
 工作流标识 `LayerColor: ColorBalance`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  ColorBalance"]
-    A["image · IMAGE<br/>cyan_red · FLOAT<br/>magenta_green · FLOAT<br/>yellow_blue · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: ColorBalance · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,17 +166,7 @@ flowchart LR
 
 工作流标识 `LayerColor: ColorofShadowHighlightV2`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  Colorof Shadow Highlight V2"]
-    A["image · IMAGE<br/>shadow_brightness · FLOAT<br/>shadow_saturation · FLOAT<br/>shadow_hue · INT<br/>另有 7 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: Colorof Shadow Highlight V2 · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,15 +190,7 @@ flowchart LR
 
 工作流标识 `LayerColor: ColorTemperature`　·　菜单 `😺dzNodes/LayerColor`
 
-```mermaid
-flowchart LR
-    N["LayerColor  ColorTemperature"]
-    A["image · IMAGE<br/>temperature · FLOAT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LayerColor: ColorTemperature · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
