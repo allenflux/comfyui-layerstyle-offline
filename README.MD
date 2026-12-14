@@ -180,7 +180,7 @@ comfy node install comfyui-layerstyle-offline@2.0.47 --mode local --no-deps --ex
 | [LayerUtility: Float](docs-cn/ports-15.md#node-143) | `LayerUtility: Float` | 1 / 0 | `FLOAT` · `STRING` |
 | [LayerUtility: Gray Value](docs-cn/ports-15.md#node-144) | `LayerUtility: GrayValue` | 1 / 0 | `INT` |
 | [LayerUtility: HSV Value](docs-cn/ports-15.md#node-145) | `LayerUtility: HSV Value` | 1 / 0 | `INT` |
-| [LayerUtility: If](docs-cn/ports-15.md#node-146) | `LayerUtility: If` | 3 / 0 | `*` |
+| [LayerUtility: If](docs-cn/ports-15.md#node-146) | `LayerUtility: If `（末尾含一个空格） | 3 / 0 | `*` |
 | [LayerUtility: Image Batch To List(Multi)](docs-cn/ports-15.md#node-147) | `LayerUtility: ImageBatchToList` | 2 / 0 | `IMAGE` |
 | [LayerUtility: Image List To Batch(Multi)](docs-cn/ports-15.md#node-148) | `LayerUtility: ImageListToBatch` | 1 / 0 | `IMAGE` |
 | [LayerUtility: Integer](docs-cn/ports-15.md#node-149) | `LayerUtility: Integer` | 1 / 0 | `INT` · `STRING` |
